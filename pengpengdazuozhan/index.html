@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>碰碰大作战_碰碰大作战派对玩法_碰碰大作战多人竞技攻略</title>
+<meta name="description" content="碰碰大作战是轻松欢乐的多人碰碰竞技派对游戏，收录碰碰大作战角色、玩法模式、赛季资讯与实用对战攻略，一起撞出快乐。">
+<meta name="keywords" content="碰碰大作战,碰碰大作战派对玩法,碰碰大作战多人竞技,碰碰大作战攻略">
+<link rel="canonical" href="https://www.pengpengdazuozhan.com/">
+<meta property="og:title" content="碰碰大作战_碰碰大作战派对玩法_碰碰大作战多人竞技攻略">
+<meta property="og:description" content="碰碰大作战是轻松欢乐的多人碰碰竞技派对游戏，收录角色、玩法模式、赛季资讯与实用对战攻略。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-deep:#3a2ecb;
+  --accent:#ff5c8a;
+  --accent-2:#ffb431;
+  --ink:#1d1f33;
+  --ink-soft:#4a4e6b;
+  --line:#e4e6f3;
+  --bg:#f6f7fe;
+  --card:#ffffff;
+  --mint:#20c7a8;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(58,46,203,.10);
+  --shadow-hover:0 18px 44px rgba(58,46,203,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:72px 0}
+.section-head{max-width:760px;margin-bottom:36px}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:rgba(91,75,255,.09);padding:5px 14px;border-radius:999px;margin-bottom:14px;
+}
+h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin-bottom:14px}
+h3{font-size:clamp(1.1rem,2.2vw,1.3rem);margin-bottom:10px}
+.section-head p{color:var(--ink-soft);font-size:1.02rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:22px;height:70px}
+.logo{
+  font-size:1.28rem;font-weight:900;color:var(--ink);letter-spacing:.02em;
+  display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--accent) 0 38%,var(--brand) 39% 100%);
+  box-shadow:0 0 0 3px rgba(91,75,255,.16);
+}
+.nav-links{display:flex;gap:6px;margin-left:auto}
+.nav-links a{
+  padding:9px 14px;border-radius:999px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(91,75,255,.1);color:var(--brand-deep);outline:none}
+.nav-cta{
+  background:var(--brand);color:#fff!important;font-weight:700;font-size:.9rem;
+  padding:10px 20px;border-radius:999px;border:none;cursor:pointer;
+  transition:.22s;box-shadow:0 6px 16px rgba(91,75,255,.32);
+}
+.nav-cta:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:12px;width:44px;height:44px;cursor:pointer;color:var(--ink);
+  font-size:1.25rem;line-height:1;
+}
+@media(max-width:900px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;top:70px;left:0;right:0;background:#fff;
+    flex-direction:column;gap:2px;padding:10px 5vw 18px;
+    border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(29,31,51,.08);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 8px;border-radius:10px}
+  .nav-cta{display:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 82% -10%,rgba(255,92,138,.22),transparent 62%),
+    radial-gradient(760px 480px at 8% 8%,rgba(91,75,255,.24),transparent 60%),
+    linear-gradient(160deg,#f8f8ff 0%,#eef0ff 48%,#fff 100%);
+  padding:74px 0 66px;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.15rem);
+  margin-bottom:20px;
+}
+.hero h1 span{
+  background:linear-gradient(100deg,var(--brand),var(--accent) 70%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin-bottom:28px;max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:.98rem;
+  padding:13px 28px;border-radius:999px;transition:.24s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(91,75,255,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 16px 30px rgba(58,46,203,.34)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid rgba(91,75,255,.36)}
+.btn-ghost:hover{border-color:var(--brand);background:rgba(91,75,255,.06)}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:900}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:26px;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.badge-float{
+  position:absolute;background:#fff;border-radius:16px;padding:10px 16px;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand-deep);
+  display:flex;align-items:center;gap:8px;
+}
+.badge-float.b1{top:-16px;left:-14px;animation:float 5s ease-in-out infinite}
+.badge-float.b2{bottom:-16px;right:-10px;animation:float 6s ease-in-out infinite .8s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero{padding:48px 0 54px}
+  .badge-float.b1{left:6px;top:-12px}
+  .badge-float.b2{right:4px}
+}
+
+/* ---------- Modes ---------- */
+.mode-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:22px}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:26px;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(29,31,51,.04);
+  transition:.26s;position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(91,75,255,.3)}
+.card .ico{
+  width:50px;height:50px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.4rem;margin-bottom:16px;background:rgba(91,75,255,.1);color:var(--brand-deep);
+}
+.card:nth-child(2n) .ico{background:rgba(255,92,138,.12);color:#d63a68}
+.card:nth-child(3n) .ico{background:rgba(255,180,49,.16);color:#a86c00}
+.card:nth-child(4n) .ico{background:rgba(32,199,168,.14);color:#0e7f6c}
+.card p{color:var(--ink-soft);font-size:.95rem}
+.card .meta{margin-top:14px;font-size:.82rem;color:var(--brand);font-weight:700}
+
+/* ---------- Characters ---------- */
+.char-section{background:linear-gradient(180deg,#fff,#f3f4ff 60%,#fff)}
+.char-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.char-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:.26s;
+}
+.char-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.char-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.char-card .body{padding:18px 20px 22px}
+.char-card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:rgba(91,75,255,.1);color:var(--brand-deep);margin-bottom:9px;
+}
+.char-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- Filter / News ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,75,255,.28)}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.news-item{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:24px;
+  transition:.24s;display:flex;flex-direction:column;
+}
+.news-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.news-item .date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.news-item h3{margin:8px 0 10px;font-size:1.08rem}
+.news-item p{font-size:.93rem;color:var(--ink-soft);flex-grow:1}
+.news-item .foot{margin-top:16px;display:flex;align-items:center;gap:12px}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.84rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:rgba(255,92,138,.12);border-color:var(--accent);color:#d63a68}
+.copy-btn{
+  border:none;background:none;font-size:.84rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;padding:6px 2px;transition:.2s;
+}
+.copy-btn:hover{color:var(--brand)}
+.no-result{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:36px;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ---------- Guide / FAQ ---------- */
+.guide-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+.steps{counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);padding:22px 24px 22px 24px;margin-bottom:16px;
+  border:1px solid var(--line);position:relative;padding-left:70px;
+  transition:.22s;
+}
+.step:hover{border-color:rgba(91,75,255,.34);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:22px;top:22px;font-weight:900;font-size:1.1rem;color:var(--brand);
+  background:rgba(91,75,255,.1);width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.93rem;color:var(--ink-soft)}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:18px 20px;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;transition:.2s;
+}
+.faq-q:hover{color:var(--brand-deep);background:rgba(91,75,255,.04)}
+.faq-q .arrow{transition:.28s;color:var(--brand);font-weight:900}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 20px}
+.faq-a p{padding:0 0 18px;font-size:.93rem;color:var(--ink-soft)}
+@media(max-width:900px){.guide-wrap{grid-template-columns:1fr}}
+
+/* ---------- Comments ---------- */
+.comment-section{background:linear-gradient(180deg,#f3f4ff,#fff)}
+.comment-box{background:#fff;border-radius:var(--radius);padding:26px;border:1px solid var(--line)}
+.comment-box textarea{
+  width:100%;min-height:92px;border:1px solid var(--line);border-radius:12px;padding:14px;
+  font-family:inherit;font-size:.95rem;resize:vertical;color:var(--ink);background:#fbfbff;
+}
+.comment-box textarea:focus{outline:2px solid rgba(91,75,255,.4);border-color:var(--brand)}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:14px;flex-wrap:wrap;gap:12px}
+.comment-actions .hint{font-size:.82rem;color:var(--ink-soft)}
+.comment-list{margin-top:26px;display:grid;gap:16px}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:flex;gap:14px;transition:.22s;
+}
+.comment:hover{box-shadow:var(--shadow)}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:0 0 44px;display:grid;place-items:center;
+  font-weight:900;color:#fff;font-size:.95rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.comment .c-body strong{font-size:.92rem;display:block;margin-bottom:3px}
+.comment .c-body p{font-size:.93rem;color:var(--ink-soft)}
+.comment .c-body .c-time{font-size:.76rem;color:#9aa0bd;margin-top:6px}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand) 55%,#7a5cff 100%);
+  border-radius:26px;padding:52px 40px;color:#fff;text-align:center;
+  box-shadow:0 24px 60px rgba(58,46,203,.28);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:rgba(255,180,49,.28);filter:blur(60px);right:-80px;top:-120px;
+}
+.cta-band h2{color:#fff;margin-bottom:12px}
+.cta-band p{color:rgba(255,255,255,.86);max-width:620px;margin:0 auto 28px}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.cta-band .btn-primary:hover{background:#f2f2ff;color:var(--brand-deep)}
+@media(max-width:640px){.cta-band{padding:40px 22px}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#171a2c;color:#b9bed9;padding:58px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:16px}
+.site-footer .logo{color:#fff;margin-bottom:14px}
+.site-footer p{font-size:.9rem;line-height:1.85}
+.site-footer li{margin-bottom:9px}
+.site-footer a{color:#b9bed9;font-size:.9rem;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:38px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8a90b0;
+}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- Toast & back to top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 14px 34px rgba(0,0,0,.24);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(91,75,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- Modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,26,44,.6);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:300;padding:20px;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:22px;max-width:440px;width:100%;padding:32px;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;text-align:center;
+}
+.modal h3{margin-bottom:10px}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin-bottom:22px}
+.modal .close{
+  position:absolute;right:14px;top:12px;border:none;background:none;font-size:1.5rem;
+  color:#9aa0bd;cursor:pointer;line-height:1;
+}
+.modal .close:hover{color:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="碰碰大作战首页"><span class="dot" aria-hidden="true"></span>碰碰大作战</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#modes">玩法模式</a>
+      <a href="#heroes">碰碰角色</a>
+      <a href="#news">赛季资讯</a>
+      <a href="#guide">对战攻略</a>
+      <a href="#faq">常见问答</a>
+      <a href="#community">玩家社区</a>
+    </nav>
+    <button class="nav-cta" id="joinBtn">预约开撞</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">多人碰碰竞技派对</span>
+        <h1>碰碰大作战，<span>撞出你的快乐</span></h1>
+        <p class="lead">
+          碰碰大作战是一款以圆润角色与弹性物理为核心的多人碰碰竞技派对游戏。在这里，你不需要复杂的技能连招，只要掌握方向、角度与节奏，就能在碰碰大作战的赛场上把对手送出界外。三分钟一局，随时开局，随时开撞。
+        </p>
+        <div class="hero-actions">
+          <a href="#modes" class="btn btn-primary">查看玩法模式</a>
+          <a href="#guide" class="btn btn-ghost">阅读对战攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3–8</strong><span>单局人数</span></div>
+          <div><strong>约 3 分钟</strong><span>平均对局时长</span></div>
+          <div><strong>12+</strong><span>碰碰角色</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80"
+             alt="碰碰大作战多人碰碰竞技派对的对战场景" width="900" height="640" loading="eager">
+        <div class="badge-float b1">🫧 弹性碰撞物理</div>
+        <div class="badge-float b2">🏆 赛季段位赛</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODES -->
+  <section class="section" id="modes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Modes</span>
+        <h2>碰碰大作战的五种核心玩法</h2>
+        <p>碰碰大作战把"碰撞"这件事做出了层次。不同模式对角度、时机和队友配合的要求各不相同，新手可以从擂台模式入门，老玩家则更偏爱道具乱斗与接力赛。</p>
+      </div>
+      <div class="mode-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⭕</div>
+          <h3>圆形擂台</h3>
+          <p>碰碰大作战的经典模式。所有玩家在缩小的圆形擂台上互相碰撞，最后留在台上的人获胜。场地边缘会随时间收缩，逼迫玩家主动进攻。</p>
+          <div class="meta">适合：单人入门 · 时长约 2 分钟</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>目标争夺</h3>
+          <p>场地中央刷新能量球，玩家碰撞争夺并把球推入己方区域。碰碰大作战的团队配合在此模式中被放大，挡人、卡位比盲目冲撞更重要。</p>
+          <div class="meta">适合：3v3 团队 · 时长约 4 分钟</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎁</div>
+          <h3>道具乱斗</h3>
+          <p>地面不断掉落弹簧、磁力、加速等道具。碰碰大作战的道具没有绝对强弱，一条加速带配合侧向碰撞，往往能打出整局最精彩的场面。</p>
+          <div class="meta">适合：8 人混战 · 时长约 3 分钟</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏃</div>
+          <h3>接力竞速</h3>
+          <p>在环形赛道上碰撞前进，推动队友或干扰对手。碰碰大作战的竞速不是比谁跑得快，而是比谁更会用碰撞借力转向。</p>
+          <div class="meta">适合：2v2 竞速 · 时长约 3 分钟</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌪️</div>
+          <h3>天旋地转</h3>
+          <p>场地会周期性地倾斜与旋转，重力方向不断变化。碰碰大作战在此模式下几乎无法预判，玩家需要在混乱中寻找稳定的碰撞节奏。</p>
+          <div class="meta">适合：进阶玩家 · 时长约 5 分钟</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👑</div>
+          <h3>王者守擂</h3>
+          <p>一人占据高台，其余玩家轮流挑战。碰碰大作战的守擂者拥有轻微重量优势，需要不断调整站位，防止被连续撞击推出高台。</p>
+          <div class="meta">适合：排位赛 · 时长不定</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HEROES -->
+  <section class="section char-section" id="heroes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Characters</span>
+        <h2>碰碰角色：重量、弹性与手感</h2>
+        <p>碰碰大作战的角色不是换皮，每个角色的质量、摩擦力和碰撞弹性都有差异。轻量角色转向快但容易被弹飞，重量角色则能稳稳卡住地形。选角色前，先想清楚你要打进攻还是守位。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=600&q=80"
+               alt="碰碰大作战中轻量型角色弹弹球的外观展示" width="600" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">轻量 · 高机动</span>
+            <h3>弹弹球</h3>
+            <p>碰碰大作战中弹性最高的角色，起步快、转向灵活，适合在擂台边缘游走，但被正面撞击时容易被弹飞出界。</p>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?auto=format&fit=crop&w=600&q=80"
+               alt="碰碰大作战中重量型角色铁憨憨的碰撞造型" width="600" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">重量 · 强压制</span>
+            <h3>铁憨憨</h3>
+            <p>碰碰大作战里的"推土机"，质量大、摩擦高，正面碰撞几乎不吃亏。缺点是转向慢，一旦被绕后就需要队友接应。</p>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
+               alt="碰碰大作战中平衡型角色圆圆宝的圆润外形" width="600" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">平衡 · 万能位</span>
+            <h3>圆圆宝</h3>
+            <p>各项数值均衡的碰碰大作战角色，容错率高。没有明显短板，也没有特别突出的优势，适合第一次接触碰碰大作战的玩家。</p>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1516245834210-c4c142787335?auto=format&fit=crop&w=600&q=80"
+               alt="碰碰大作战中技巧型角色风火轮的滚动形态" width="600" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">技巧 · 高上限</span>
+            <h3>风火轮</h3>
+            <p>移动时自带小幅加速的碰碰大作战角色，连续命中有额外动能。上限很高，但需要长时间练习才能把握碰撞后的收力时机。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Season News</span>
+        <h2>碰碰大作战赛季资讯</h2>
+        <p>这里是碰碰大作战的赛季动态汇总。按主题筛选你想了解的内容，无论是平衡性调整还是新场地上线，都会第一时间更新。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="update">版本更新</button>
+        <button class="chip" data-filter="map">新场地上线</button>
+        <button class="chip" data-filter="event">活动与联动</button>
+        <button class="chip" data-filter="balance">平衡性调整</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-item" data-cat="update">
+          <span class="date">2026.11.28</span>
+          <h3>碰碰大作战 3.4 版本：擂台收圈节奏更平滑</h3>
+          <p>本次更新调整了圆形擂台的收圈曲线，前 60 秒收缩速度放缓，让新手有更多时间熟悉走位。碰碰大作战的匹配时间也同步缩短。</p>
+          <div class="foot">
+            <button class="like-btn" aria-label="点赞这条资讯">❤ <span>128</span></button>
+            <button class="copy-btn" data-link="https://www.pengpengdazuozhan.com/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item" data-cat="map">
+          <span class="date">2026.11.20</span>
+          <h3>新场地「糖果旋涡」今日上线</h3>
+          <p>糖果旋涡是碰碰大作战首个带漩涡引力的场地，场地中央的旋转气流会持续影响碰撞方向。喜欢借力打力的玩家会非常享受这块新地图。</p>
+          <div class="foot">
+            <button class="like-btn" aria-label="点赞这条资讯">❤ <span>204</span></button>
+            <button class="copy-btn" data-link="https://www.pengpengdazuozhan.com/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item" data-cat="event">
+          <span class="date">2026.11.12</span>
+          <h3>冬季联动：碰碰大作战 × 暖冬公园</h3>
+          <p>限时联动期间登录碰碰大作战即可领取雪人造型，参与接力竞速还有机会获得专属碰撞特效。活动将持续到 12 月底。</p>
+          <div class="foot">
+            <button class="like-btn" aria-label="点赞这条资讯">❤ <span>96</span></button>
+            <button class="copy-btn" data-link="https://www.pengpengdazuozhan.com/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item" data-cat="balance">
+          <span class="date">2026.11.05</span>
+          <h3>平衡性调整：铁憨憨摩擦系数下调</h3>
+          <p>针对高段位对局中重量角色的压制力，开发组下调了铁憨憨的摩擦系数，使其转向不再过于僵硬。碰碰大作战希望每个角色都有可用空间。</p>
+          <div class="foot">
+            <button class="like-btn" aria-label="点赞这条资讯">❤ <span>157</span></button>
+            <button class="copy-btn" data-link="https://www.pengpengdazuozhan.com/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item" data-cat="update">
+          <span class="date">2026.10.27</span>
+          <h3>碰碰大作战训练场新增碰撞轨迹回放</h3>
+          <p>训练场现在可以记录每一次碰撞的轨迹与速度，方便玩家复盘角度判断。碰碰大作战的新手引导流程也补充了侧撞教学。</p>
+          <div class="foot">
+            <button class="like-btn" aria-label="点赞这条资讯">❤ <span>73</span></button>
+            <button class="copy-btn" data-link="https://www.pengpengdazuozhan.com/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item" data-cat="event">
+          <span class="date">2026.10.15</span>
+          <h3>社区挑战赛报名开启</h3>
+          <p>面向全体玩家的碰碰大作战社区挑战赛开启报名，采用擂台与目标争夺双模式积分制。报名截止时间为 12 月 10 日。</p>
+          <div class="foot">
+            <button class="like-btn" aria-label="点赞这条资讯">❤ <span>188</span></button>
+            <button class="copy-btn" data-link="https://www.pengpengdazuozhan.com/#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>碰碰大作战实战攻略：从会撞到会赢</h2>
+        <p>碰碰大作战的上手门槛很低，但进阶空间很大。下面五条是从上千场对局中总结出的经验，按顺序练习，通常一周内就能感受到明显变化。</p>
+      </div>
+      <div class="guide-wrap">
+        <div class="steps">
+          <article class="step">
+            <h3>先学站位，再学撞人</h3>
+            <p>碰碰大作战的胜负往往在碰撞发生前就已决定。站在擂台中心偏内侧、背靠场地中央，能把被推出去的风险降到最低。新手最容易犯的错误是为了追人而贴到边缘。</p>
+          </article>
+          <article class="step">
+            <h3>侧撞优于正撞</h3>
+            <p>正面碰撞是力量的比拼，侧面碰撞则是角度的艺术。用持续的侧向压力把对手沿切线方向推出场外，比硬顶更省力，也更难被反制。这也是碰碰大作战最核心的技巧。</p>
+          </article>
+          <article class="step">
+            <h3>学会刹车与收力</h3>
+            <p>很多玩家撞出去之后自己也跟着掉出边界。碰碰大作战里松开方向键会带来明显的减速，冲刺后立刻反向轻点，可以让你停在边缘而不至于出界。</p>
+          </article>
+          <article class="step">
+            <h3>道具是节奏工具</h3>
+            <p>弹簧适合开团，磁力适合拉扯，加速适合抓落单。碰碰大作战的道具价值不在效果本身，而在于它帮你把对局节奏拉到自己熟悉的位置。</p>
+          </article>
+          <article class="step">
+            <h3>团队模式多用挡拆</h3>
+            <p>在目标争夺里，队友负责带球时，你的任务不是抢球，而是站在对手与球之间。碰碰大作战的团队配合不靠语音，靠默契的站位与一次及时的横向撞击。</p>
+          </article>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:20px">
+            <h3>新手阵容建议</h3>
+            <p>前 20 局建议固定使用圆圆宝，熟悉碰撞反馈。之后可以尝试弹弹球练走位，最后再上风火轮挑战高上限的操作。</p>
+            <div class="meta">推荐练习时长：每角色 30 局</div>
+          </div>
+          <div class="card">
+            <h3>设备与手感</h3>
+            <p>碰碰大作战支持触屏与手柄。触屏建议将方向灵敏度调至中档，手柄则建议开启震动反馈，碰撞瞬间的手感提示能帮助你判断力度。</p>
+            <div class="meta">建议：先打 5 局训练场再进排位</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>碰碰大作战常见问题</h2>
+        <p>整理玩家在碰碰大作战社区中最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">碰碰大作战需要付费才能玩吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>碰碰大作战本体免费，所有玩法模式对所有玩家开放。角色外观与碰撞特效属于可选内容，不影响碰撞数值与对局平衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">碰碰大作战单局时间长吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>多数模式单局在 3 分钟左右，擂台模式甚至可以在 2 分钟内结束。碰碰大作战的设计目标就是利用碎片时间开一局。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手应该从哪个模式开始？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议从圆形擂台开始，规则简单、反馈直接。熟悉基本碰撞手感后，再进入道具乱斗与目标争夺，逐步适应更复杂的场地规则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">碰碰大作战支持跨平台联机吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>支持。手机端与平板端可以互相匹配，账号数据互通。使用同一账号登录即可在不同设备上继续你的段位进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">段位赛的匹配机制是怎样的？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>碰碰大作战采用段位与隐藏分双重匹配，优先保证对局双方实力接近。连续失败时会适当放宽匹配范围，避免长时间排队。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY / COMMENTS -->
+  <section class="section comment-section" id="community">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>玩家社区：说说你最喜欢的碰碰瞬间</h2>
+        <p>碰碰大作战的乐趣有一半来自分享。留下你的对局心得，或者写下你被撞飞的搞笑时刻，我们会挑选优质留言展示在社区精选里。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" class="eyebrow" style="margin-bottom:10px">发表留言</label>
+        <textarea id="commentInput" placeholder="例如：今天的道具乱斗里，我用一条加速带把对手顶出了糖果旋涡……" maxlength="200"></textarea>
+        <div class="comment-actions">
+          <span class="hint">友善发言，共同维护碰碰大作战社区氛围</span>
+          <button class="btn btn-primary" id="submitComment" style="padding:10px 24px;font-size:.9rem">发布留言</button>
+        </div>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">撞</div>
+          <div class="c-body">
+            <strong>圆圆宝爱好者</strong>
+            <p>碰碰大作战的侧撞技巧真的改变了我的胜率，以前总想正面硬顶，现在学会绕后之后上分明显快了。</p>
+            <div class="c-time">2026-11-30 20:14</div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">风</div>
+          <div class="c-body">
+            <strong>风火轮老司机</strong>
+            <p>糖果旋涡那张图的漩涡引力太有意思了，配合加速道具可以画出很漂亮的弧线，强烈建议大家去试试。</p>
+            <div class="c-time">2026-11-29 18:47</div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">铁</div>
+          <div class="c-body">
+            <strong>铁憨憨本憨</strong>
+            <p>作为重量角色玩家，最喜欢在目标争夺里卡位。碰碰大作战里挡人比进球更有成就感，队友进球那一刻真的很开心。</p>
+            <div class="c-time">2026-11-27 21:03</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <h2>准备好加入碰碰大作战了吗？</h2>
+        <p>无论你是想找人一起打擂台，还是想研究碰撞角度的极限，碰碰大作战都为你留了一个位置。点击下方按钮预约下一场开撞。</p>
+        <button class="btn btn-primary" id="ctaJoin">立即预约开撞</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="dot" aria-hidden="true"></span>碰碰大作战</div>
+        <p>碰碰大作战是一款轻松欢乐的多人碰碰竞技派对游戏，主打弹性碰撞物理与短时对局。我们希望每一次碰撞都能带来笑声，而不是压力。</p>
+      </div>
+      <div>
+        <h3>玩法</h3>
+        <ul>
+          <li><a href="#modes">圆形擂台</a></li>
+          <li><a href="#modes">目标争夺</a></li>
+          <li><a href="#modes">道具乱斗</a></li>
+          <li><a href="#modes">天旋地转</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#heroes">碰碰角色</a></li>
+          <li><a href="#news">赛季资讯</a></li>
+          <li><a href="#guide">对战攻略</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区</h3>
+        <ul>
+          <li><a href="#community">玩家留言</a></li>
+          <li><a href="#community">社区挑战赛</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 碰碰大作战 保留所有权利</span>
+      <span>本站内容用于介绍碰碰大作战玩法与社区动态</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约成功</h3>
+    <p id="modalText">碰碰大作战开撞提醒已记录。我们会尽快带来新赛季与场地的最新消息，感谢你的关注。</p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "碰碰大作战",
+  "url": "https://www.pengpengdazuozhan.com/",
+  "description": "碰碰大作战是轻松欢乐的多人碰碰竞技派对游戏，收录角色、玩法模式、赛季资讯与实用对战攻略。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "碰碰大作战",
+    "url": "https://www.pengpengdazuozhan.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    mask.classList.add('open');
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('预约开撞', '碰碰大作战开撞提醒已记录。我们会尽快带来新赛季与场地的最新消息，感谢你的关注。');
+  });
+  document.getElementById('ctaJoin').addEventListener('click', function(){
+    openModal('预约开撞', '碰碰大作战开撞提醒已记录。我们会尽快带来新赛季与场地的最新消息，感谢你的关注。');
+  });
+
+  /* News filter */
+  var filterBar = document.getElementById('filterBar');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var newsGrid = document.getElementById('newsGrid');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.dataset.filter;
+    var old = newsGrid.querySelector('.no-result');
+    if(old) old.remove();
+    var shown = 0;
+    newsItems.forEach(function(item){
+      var match = (f === 'all' || item.dataset.cat === f);
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(shown === 0){
+      var d = document.createElement('div');
+      d.className = 'no-result';
+      d.textContent = '该分类暂时没有新的碰碰大作战资讯，换个分类看看吧。';
+      newsGrid.appendChild(d);
+    }
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = num - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = num + 1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* Copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制'); }
+        catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Comments */
+  var input = document.getElementById('commentInput');
+  var submit = document.getElementById('submitComment');
+  var list = document.getElementById('commentList');
+  submit.addEventListener('click', function(){
+    var text = input.value.trim();
+    if(!text){
+      showToast('请先写下你的碰碰心得');
+      input.focus();
+      return;
+    }
+    var article = document.createElement('article');
+    article.className = 'comment';
+    article.innerHTML =
+      '<div class="avatar" aria-hidden="true">我</div>' +
+      '<div class="c-body"><strong>碰碰玩家</strong>' +
+      '<p></p>' +
+      '<div class="c-time">' + new Date().toLocaleString('zh-CN', {hour12:false}) + '</div></div>';
+    article.querySelector('p').textContent = text;
+    list.insertBefore(article, list.firstChild);
+    input.value = '';
+    showToast('留言已发布');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
